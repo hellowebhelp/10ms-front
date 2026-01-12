@@ -1,0 +1,135 @@
+/* Home 1 style */
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap');
+
+.hero__897_ground {
+    width: 100%;
+    height: auto;
+    padding-bottom: 2.5rem;
+    padding-top: 2.5rem;
+    background-image: url('../components/images/Background_Noise.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: rgb(0 0 0 / 1);
+}
+
+.title__hero__9d87 {
+    width: 100%;
+
+}
+
+.title_img__9d08 {
+    width: 50%;
+    margin: auto;
+    height: auto;
+}
+
+.card__2_grid_idpo {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 49% 49%;
+    grid-gap: 15px;
+    padding-top: 3rem;
+}
+
+.card__gdpol_1 {
+    width: 100%;
+    /* background-color: red; */
+    padding: 15px;
+    border: 1px #dddddd35 solid;
+    border-radius: 34px;
+    background-image: linear-gradient(180deg, rgba(19, 57, 146, .4), rgba(6, 14, 83, .4));
+}
+
+.card__gdpol_2 {
+    width: 100%;
+    /* background-color: red; */
+    padding: 15px;
+    border: 1px #dddddd35 solid;
+    border-radius: 34px;
+    background-image: linear-gradient(180deg, rgba(150, 96, 20, .4), rgba(59, 37, 6, .4));
+}
+
+.title__9drj34 {
+    font-size: 24px;
+    font-weight: 400;
+    color: #fff;
+    width: 60%;
+    margin: auto;
+    text-align: center;
+    line-height: 36px;
+    padding-bottom: 15px;
+}
+
+.items__9djk {
+    width: 100%;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.link__0df86 {
+    text-align: center;
+    width: 100%;
+    color: rgb(28, 171, 85);
+    font-size: 16px;
+    text-decoration: underline;
+    display: block;
+    padding-top: 15px;
+}
+
+.items__9djk {
+    display: flex;
+    justify-content: center;
+    white-space: nowrap;
+    overflow: auto;
+
+}
+
+.items__card__09 {
+    text-align: center;
+    max-width: 122px;
+    padding-bottom: 1.25rem;
+    padding-top: 1.25rem;
+    padding-left: .5rem;
+    padding-right: .5rem;
+    text-align: center;
+    background-color: hsla(0, 0%, 100%, .1);
+    border-radius: 1rem;
+    margin-right: 20px;
+}
+
+.items__card__09:hover {
+    background-color: hsla(0, 0%, 100%, 0.164);
+
+}
+
+.items__card__09,
+.items__card__09::before,
+.items__card__09::after {
+    transition: all .3s ease-in-out;
+}
+
+.card__title__098 {
+    width: 100%;
+    padding-top: 4px;
+    font-size: 16px;
+    color: #fff;
+    text-align: center;
+}
+
+.items__card__09 img {
+    height: 70px;
+    object-fit: contain;
+
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .card__2_grid_idpo {
+        display: block;
+    }
+
+    .card__gdpol_1{
+        margin-bottom: 25px;
+    }
+}

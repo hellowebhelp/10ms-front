@@ -1,0 +1,102 @@
+/* header CSS */
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap');
+
+.header_ground {
+    width: 100%;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    background-color: rgb(255, 255, 255);
+    border-bottom: 1px solid #ddd;
+}
+
+.logo__trop {
+    width: 120px;
+    height: auto;
+}
+
+.header_grid_ground {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 150px 390px auto 260px;
+    grid-gap: 10px;
+}
+
+.search__0s9op {
+    width: 100%;
+}
+
+.search__0s9op input {
+    height: 40px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 #0000, 0 0 #0000 0 0 #0000, 0 1px 3px 0 rgba(0, 0, 0, .1), 0 1px 2px -1px rgba(0, 0, 0, .1);
+
+}
+
+.menu_items__0s98 {
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    grid-gap: 10px;
+    color: #4b5563 !important;
+}
+
+.login_head_btn__908 {
+    font-weight: 600;
+    margin-left: 8px;
+    background-color: #1cab55;
+
+}
+
+.login__9d8__ud {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-gap: 6px;
+}
+
+.call__6eop0__hf {
+    font-size: 17px;
+}
+
+.call__6eop0__hf a {
+    display: flex;
+    place-items: center;
+
+}
+
+.call__tu07 {
+    margin-left: 3px;
+    color: #1cab55;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.language__9d87 {
+    font-size: 15px;
+    font-weight: 500;
+    border: 1px solid #ddd;
+    cursor: pointer;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+    .menu_items__0s98 {
+        display: none;
+    }
+
+    .search__0s9op {
+        display: none;
+    }
+
+    .header_grid_ground {
+        grid-template-columns: 100px auto;
+        justify-content: space-between;
+    }
+
+    .logo__trop {
+        margin-top: 4px;
+    }
+
+    .login__9d8__ud {
+        grid-template-columns: 50px 60px 80px;
+    }
+}
